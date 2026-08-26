@@ -1,0 +1,69 @@
+#arthemitic operators
+# + _ * / // % ** 
+#PRINT(5+2.2)
+#PRINT(5 - 2)
+#PRINT(5 * 2)
+#PRINT(5 / 2)
+#print(-5//2) #floor division
+#print(5%2)
+#print(5**2)
+
+
+#print("a"+"b")
+#print("a"*3)
+
+#camparison operators
+# < > <= >= !=
+#print(3>5)
+#print(3<5)
+# print("a">"b")
+# print("Vikram">"vikram")
+# print("Vikram">"Vicky")
+
+#logical operators
+# or,not,not
+x=5
+y=7
+# print(x<10 and y>3)
+# print(y>3 or x>10)
+# print(x<10 or z>3)
+# print(x<10 and z>3)
+# print(y>8 or z<4)
+# print(y>9 and z<6)
+# print(not x>4)
+# print(not x)
+# z=0
+# print(not z)
+
+#assignment operators
+# = + += -= *= /= //= **= %=
+x=5
+x+=3 #x=3+5
+print(x)
+
+x*=2
+x/=4
+print(x)
+
+n=36
+n%=4 #n=n%4
+print(n)
+
+s="aa"
+s*=2
+print(s)
+
+s= "h"
+s +="e"
+s+="l"
+s+="l"
+s+="o"
+print(s)
+
+#walrus operator
+x=5
+print(x>3)
+print(x:=5>3)
+print(x:=5<10)
+
+
